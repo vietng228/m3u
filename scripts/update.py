@@ -3,9 +3,11 @@
 import base64
 import hashlib
 import os
+import re
 import struct
 import sys
 import time
+import unicodedata
 from pathlib import Path
 
 import requests
@@ -75,6 +77,111 @@ def build_aad(counter: int, key_id: int, created_at: int, salt: bytes, iv: bytes
     )
 
 
+LOGO_BASE = "https://raw.githubusercontent.com/vietng228/m3u/main/logos/"
+LOGO_FILES = {
+    "VTV1": "vtv1hd",
+    "VTV2": "vtv2hd",
+    "VTV3": "vtv3hd",
+    "VTV4": "vtv4hd",
+    "VTV5": "vtv5hd",
+    "VTV5 Tây Nam Bộ": "vtv5hdtnb",
+    "VTV5 Tây Nguyên": "vtv5hdtn",
+    "VTV6": "vtv6hd",
+    "VTV7": "vtv7hd",
+    "VTV8": "vtv8hd",
+    "VTV9": "vtv9hd",
+    "VTV10": "vtv10",
+    "ANTV HD": "antv-hd",
+    "QPVN HD": "qpvn-hd",
+    "HTV1": "htv1",
+    "HTV2": "htv2hd",
+    "HTV3": "htv3",
+    "HTV7": "htv7hd",
+    "HTV9": "htv9hd",
+    "HTV Thể Thao": "htvthethaohd",
+    "HTVC Du Lịch và Cuộc Sống": "htvcdulichhd",
+    "HTVC Gia Đình": "htvcgiadinhhd",
+    "HTVC Phim": "htvcphimhd",
+    "HTVC Phụ Nữ": "htvcphunuhd",
+    "HTVC Thuần Việt": "htvcthuanviet",
+    "HTVC Plus": "htvcplushd",
+    "Vĩnh Long 1": "thvl1hd",
+    "Vĩnh Long 2": "thvl2hd",
+    "Vĩnh Long 3": "thvl3hd",
+    "Vĩnh Long 4": "thvl4hd",
+    "Vĩnh Long 5": "thvl5hd",
+    "Cần Thơ 1": "cantho1",
+    "Cần Thơ 2": "cantho2",
+    "Cần Thơ 3": "cantho3",
+    "An Giang 1": "angiang1",
+    "An Giang 2": "angiang2",
+    "An Giang 3": "angiang3",
+    "Cà Mau": "camau",
+    "Đồng Nai 1": "dongnai1",
+    "Đồng Nai 2": "dongnai2",
+    "Đồng Tháp 1": "dongthap",
+    "Đồng Tháp 2": "dongthap2",
+    "Lâm Đồng 1": "lamdong1",
+    "TH Lâm Đồng 2": "lamdong2",
+    "Tây Ninh": "tayninhtv",
+    "Đà Nẵng 1": "danang1",
+    "Đà Nẵng 2": "danang2",
+    "Đắk Lắk": "daklak",
+    "Gia Lai": "gialai",
+    "Thừa Thiên Huế": "hue",
+    "Khánh Hòa": "khanhhoa",
+    "Khánh Hòa 1": "khanhhoa1",
+    "Quảng Ngãi": "quangngai",
+    "Quảng Trị": "quangtri",
+    "Hà Nội 1": "hanoi1",
+    "Hà Nội 2": "hanoi2",
+    "Bắc Ninh": "bacninh",
+    "Cao Bằng": "caobang",
+    "Điện Biên": "dienbien",
+    "Hà Tĩnh": "hatinh",
+    "Hải Phòng": "haiphong",
+    "Hải Phòng 3": "haiphong3",
+    "Hưng Yên": "hungyen",
+    "Lai Châu": "laichau",
+    "Lạng Sơn": "langson",
+    "Lào Cai": "laocai",
+    "Ninh Bình": "ninhbinh",
+    "Nghệ An": "nghean",
+    "Phú Thọ": "phutho",
+    "Quảng Ninh 1": "quangninh1",
+    "Quảng Ninh 3": "quangninh3",
+    "Sơn La": "sonla",
+    "Thanh Hóa": "thanhhoa",
+    "Tuyên Quang": "tuyenquang",
+    "Thái Nguyên": "thainguyen",
+}
+
+
+def logo_key(name: str) -> str:
+    name = unicodedata.normalize("NFD", name)
+    name = "".join(c for c in name if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9+]+", "", name)
+
+
+LOGO_BY_KEY = {logo_key(n): f for n, f in LOGO_FILES.items()}
+
+
+def apply_logos(text: str) -> str:
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF:") or "," not in line:
+            continue
+        file = LOGO_BY_KEY.get(logo_key(line.rsplit(",", 1)[1]))
+        if not file:
+            continue
+        url = f'tvg-logo="{LOGO_BASE}{file}.png"'
+        if "tvg-logo=" in line:
+            lines[i] = re.sub(r'tvg-logo="[^"]*"', lambda _: url, line, count=1)
+        else:
+            lines[i] = line.replace("#EXTINF:-1", "#EXTINF:-1 " + url, 1)
+    return "\n".join(lines)
+
+
 def normalize_playlist(text: str) -> str:
     text = text.lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n").strip()
 
@@ -83,7 +190,7 @@ def normalize_playlist(text: str) -> str:
     if "#EXTINF:" not in text:
         raise RuntimeError("Playlist nguồn không có kênh")
 
-    return text + "\n"
+    return apply_logos(text) + "\n"
 
 
 def count_channels(text: str) -> int:
