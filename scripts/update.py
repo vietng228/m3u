@@ -154,6 +154,12 @@ LOGO_FILES = {
     "Thanh Hóa": "thanhhoa",
     "Tuyên Quang": "tuyenquang",
     "Thái Nguyên": "thainguyen",
+    "ANTV": "antv-hd",
+    "QPVN": "qpvn-hd",
+    "HTV2 - Vie Channel": "htv2hd",
+    "Huế": "hue",
+    "Lâm Đồng 2": "lamdong2",
+    "Quảng Ngãi 1": "quangngai",
 }
 
 
@@ -186,7 +192,9 @@ def normalize_playlist(text: str) -> str:
     text = text.lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n").strip()
 
     if not text.startswith("#EXTM3U"):
-        raise RuntimeError("Nguồn không phải playlist M3U hợp lệ")
+        if not text.startswith("#EXTINF:"):
+            raise RuntimeError("Nguồn không phải playlist M3U hợp lệ")
+        text = "#EXTM3U\n" + text
     if "#EXTINF:" not in text:
         raise RuntimeError("Playlist nguồn không có kênh")
 
