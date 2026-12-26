@@ -41,73 +41,79 @@ https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
 #EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://vtvgo-images.vtvdigital.vn/images/20230626/dc6d5dca-2e23-4dde-9c61-572df9b2bfcf.jpg",QPVN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htv1.png" tvg-id="htv1" tvg-name="HTV1" group-title="HTV",HTV1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=ef08318228806459
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htv2hd.png" tvg-id="htv2hd" tvg-name="HTV2" group-title="HTV",HTV2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=b7dcca802533080c
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htv3.png" tvg-id="htv3" tvg-name="HTV3" group-title="HTV",HTV3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=a74963bf148c997f
-
-#EXTINF:-1 tvg-id="htv4" tvg-name="HTV4" tvg-logo="https://images.fptplay53.net/media/channels/OTT_ECS/2026/07/06/htv4.png" group-title="HTV",HTV4
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=12817d51ab4c11e5
-
-#EXTINF:-1 tvg-id="htv5-bchannel" tvg-name="HTV5 Bchannel" tvg-logo="https://images.fptplay53.net/media/channels/OTT_ECS/2026/07/06/htv5-bchannel.png" group-title="HTV",HTV5 Bchannel
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=9caae5aff7c2792a
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htv7hd.png" tvg-id="htv7hd" tvg-name="HTV7" group-title="HTV",HTV7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=a1c7d8e0d968b02c
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htv9hd.png" tvg-id="htv9hd" tvg-name="HTV9" group-title="HTV",HTV9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=70412fa887c58f06
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvthethaohd.png" tvg-id="htvthethaohd" tvg-name="HTV Thể Thao" group-title="HTV",HTV Thể Thao
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=f5c398e5382cb60b
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcthuanviet.png" tvg-id="htvcthuanviet" tvg-name="HTVC Thuần Việt" group-title="HTV",HTVC Thuần Việt
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=8e66d6621202ecf0
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcplushd.png" tvg-id="htvcplushd" tvg-name="HTVC Plus" group-title="HTV",HTVC Plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=c905334a8a0fdea4
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcdulichhd.png" tvg-id="htvcdulichhd" tvg-name="HTVC Du Lịch" group-title="HTV",HTVC Du Lịch
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=c6e5f06e9690d3f9
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcphimhd.png" tvg-id="htvcphimhd" tvg-name="HTVC Phim" group-title="HTV",HTVC Phim
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=a9e131dc015e56e0
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcgiadinhhd.png" tvg-id="htvcgiadinhhd" tvg-name="HTVC Gia Đình" group-title="HTV",HTVC Gia Đình
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=b742011fa1b9f3d1
-
-#EXTINF:-1 tvg-logo="https://vietmitv.id.vn/logos/vietng228-20261013/htvcphunuhd.png" tvg-id="htvcphunuhd" tvg-name="HTVC Phụ Nữ" group-title="HTV",HTVC Phụ Nữ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:92.0) Gecko/20100101 Firefox/92.0
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://vietmitv.id.vn/c.php?k=5cf49ec0c08802c8
+#EXTINF:-1 tvg-id="28" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/07/16/185783-505482-HTV1.png" group-title="HTV",HTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://hplus.com.vn/
+#EXTVLCOPT:http-origin=https://hplus.com.vn/
+https://rd.locket.top/tv360.m3u8?id=htv1
+#EXTINF:-1 tvg-id="29" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/904719-HTV2HD.png" group-title="HTV",HTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv2
+#EXTINF:-1 tvg-id="30" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/750643-HTV3.png" group-title="HTV",HTV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv3
+#EXTINF:-1 tvg-id="31" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/08/14/359584-htv-key-web.png" group-title="HTV",HTV Key
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv4
+#EXTINF:-1 tvg-id="32" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/928755-665121-HTV7HD.png" group-title="HTV",HTV7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv7
+#EXTINF:-1 tvg-id="33" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/422430-665121-HTV9HD.png" group-title="HTV",HTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv9
+#EXTINF:-1 tvg-id="34" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/546898-111250-HTVTT.png" group-title="HTV",HTV Thể Thao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htvtt
+#EXTINF:-1 tvg-id="35" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/504279-ThuanViet.png" group-title="HTV",Thuần Việt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_tv
+#EXTINF:-1 tvg-id="36" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/948735-HTVC-PLUS-LOGO.png" group-title="HTV",HTV C
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htvc
+#EXTINF:-1 tvg-id="37" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/208163-DU-LICH-LOGO.png" group-title="HTV",HTV Du Lịch
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_dl
+#EXTINF:-1 tvg-id="38" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/793814-CA-NHAC-LOGO.png" group-title="HTV",HTV Ca Nhạc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_cn
+#EXTINF:-1 tvg-id="39" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png" group-title="HTV",HTV Phim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_pt
+#EXTINF:-1 tvg-id="40" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/866192-Gia-Dinh.png" group-title="HTV",HTV Gia Đình
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_gd
+#EXTINF:-1 tvg-id="41" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/143922-pn.png" group-title="HTV",HTV Phụ Nữ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_pn
+#EXTINF:-1 tvg-id="204" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/19/17/1776592892204/faf411a67b05_480_270.png" group-title="HTV",HTV5
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=htv5
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="THVL" tvg-logo="https://images.fptplay53.net/media/channels/OTT_ECS/2026/07/10/thvl1.png",Vĩnh Long 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8
