@@ -91,11 +91,6 @@ https://tv.locket.top/tv360.m3u8?id=htvc
 #EXTVLCOPT:http-referrer=https://vieon.vn/
 #EXTVLCOPT:http-origin=https://vieon.vn
 https://tv.locket.top/tv360.m3u8?id=htv_dl
-#EXTINF:-1 tvg-id="38" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/793814-CA-NHAC-LOGO.png" group-title="HTV",HTV Ca Nhạc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vieon.vn/
-#EXTVLCOPT:http-origin=https://vieon.vn
-https://tv.locket.top/tv360.m3u8?id=htv_cn
 #EXTINF:-1 tvg-id="39" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png" group-title="HTV",HTV Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vieon.vn/
